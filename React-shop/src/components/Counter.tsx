@@ -9,7 +9,7 @@ export function Counter_product({ props }: { props: CounterProps }) {
 
     return (
         <div className="flex w-fit h-8 overflow-hidden border border-black rounded-lg bg-white text-black shadow-sm">
-        
+
             <button
                 onClick={() => {
                     setAmount(
@@ -25,7 +25,6 @@ export function Counter_product({ props }: { props: CounterProps }) {
                 className="w-[40px]  px-3  text-black hover:bg-gray-100 select-none cursor-pointer"
                 aria-label="Disminuir cantidad"
             >
-                -
             </button>
 
             <input
@@ -46,7 +45,7 @@ export function Counter_product({ props }: { props: CounterProps }) {
                 max={Number(stock)}
             />
 
-    
+
             <button
                 onClick={() => {
                     setAmount(A => A + 1)

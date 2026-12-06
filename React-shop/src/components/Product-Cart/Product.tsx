@@ -21,7 +21,7 @@ export function Product_Cart({ product }: { product: Product_Basic_Data }) {
 
       <div className="relative w-full h-64 bg-gray-100 overflow-hidden flex items-center justify-center p-4">
         <img
-          src={image}
+          src={image + "?auto=compress&cs=tinysrgb&w=1200"}
           alt={title}
           loading="lazy"
           className="h-full object-cover lazyload"
