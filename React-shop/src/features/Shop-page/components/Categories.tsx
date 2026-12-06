@@ -8,7 +8,7 @@ export function Categories({ Category, set_Category }: { Category: URLSearchPara
 
 
     return (
-        <div className="w-full flex flex-rowitems-center justify-start mb-5 p-5">
+        <div className="w-full flex flex-row text-black font-semibold items-center justify-start mb-5 p-5">
 
             <div>
                 <select
