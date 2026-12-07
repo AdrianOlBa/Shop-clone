@@ -1,4 +1,4 @@
-import { useEffect, useMemo,  useState, type ReactNode } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import type { Product_Basic_Data } from "../../types/Product"; // Ajusta la ruta según tu proyecto
 import { NavLink, useParams } from "react-router";
 import { Product_quantity } from "../../utils/localstorage";
@@ -62,15 +62,8 @@ export function Product_Page(): ReactNode {
         <div className=" text-start content w-full flex-col text-black">
 
 
-            <div className="w-full   p-4 flex items-center">
-                <NavLink to="/shop"
-                    className="flex  gap-2 text-black  cursor-pointer"
-                >
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" />
-                    </svg>
-                    <span className="text-sm font-medium">Volver</span>
-                </NavLink>
+            <div className="w-full p-4 flex items-center flex  gap-2 text-gray-500">
+                    <span className="text-xl font-medium">Tienda/{product.category}/{product.title}</span>
             </div>
 
 
@@ -131,13 +124,13 @@ export function Product_Page(): ReactNode {
 
                     <Primary_button disabled={false} click={Add_to_cart}>
 
-                        "Add to cart"
+                        Add to cart
 
                     </Primary_button>
 
                 </div>
 
             </div>
-        </div>
+        </div >
     );
 }

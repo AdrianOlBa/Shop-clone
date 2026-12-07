@@ -36,7 +36,7 @@ export function Checkout({ prices }: { prices: { [index: string]: number } }) {
                 </div>
 
                 <div className="flex justify-between text-lg font-bold text-gray-900 pt-1">
-                    <span>Total due</span>
+                    <span>Total</span>
                     <span className="text-black">${total.toFixed(2)}</span>
                 </div>
             </div>
