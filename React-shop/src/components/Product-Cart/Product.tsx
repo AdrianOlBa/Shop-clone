@@ -29,8 +29,8 @@ export function Product_Cart({ product }: { product: Product_Basic_Data }) {
 
 
         {stock <= 15 && stock > 0 && (
-          <span className="absolute bottom-2 left-2 bg-white text-red-600  border border-red-600 text-sm font-semibold px-2 py-0.5 rounded">
-            ¡Quedan {stock}!
+          <span className="absolute top-4 left-1 bg-white text-red-600  border border-red-600 text-sm font-semibold px-2 py-0.5 rounded">
+            Solo {stock} unidades
           </span>
         )}
       </div>
@@ -57,16 +57,16 @@ export function Product_Cart({ product }: { product: Product_Basic_Data }) {
               (
                 <>
                   <span className="font-bold text-gray-900 text-base">
-                    ${discountedPrice}
+                    ${discountedPrice}$
                   </span>
                   <span className="text-gray-400 text-sm line-through">
-                    ${price}
+                    ${price}$
                   </span>
                 </>
               ) :
               (
                 <span className="font-bold text-gray-900 text-base">
-                  ${price}
+                  ${price}$
                 </span>
               )}
 

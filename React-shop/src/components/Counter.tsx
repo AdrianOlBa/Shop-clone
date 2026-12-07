@@ -8,7 +8,7 @@ export function Counter_product({ props }: { props: CounterProps }) {
     useEffect(() => { onUpdate(Amount) }, [Amount])
 
     return (
-        <div className="flex w-fit h-8 overflow-hidden border border-black rounded-lg bg-white text-black shadow-sm">
+        <div className="flex w-fit h-8 overflow-hidden border text-lg font-bold border-black rounded-lg bg-white text-black shadow-sm">
 
             <button
                 onClick={() => {
@@ -25,6 +25,7 @@ export function Counter_product({ props }: { props: CounterProps }) {
                 className="w-[40px]  px-3  text-black hover:bg-gray-100 select-none cursor-pointer"
                 aria-label="Disminuir cantidad"
             >
+                -
             </button>
 
             <input
@@ -32,7 +33,7 @@ export function Counter_product({ props }: { props: CounterProps }) {
                 type="number"
                 value={Amount}
                 onChange={(event) => {
-                    console.log("xdadsasd")
+                
                     console.log(event.target.value)
                     if (Number(event.target.value) >= 0) {
                         setAmount(Number(event.target.value))

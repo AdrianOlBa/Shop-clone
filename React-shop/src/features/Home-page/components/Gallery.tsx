@@ -8,7 +8,7 @@ export function Gallery() {
     const { Productos } = useProducts()
     console.log("renders")
     return (
-        <div className="w-full flex scroll-smooth flex-row flex-no-wrap overflow-x-scroll scrollbar-none gap-4 px-2">
+        <div className="w-full flex scroll-smooth flex-row flex-no-wrap overflow-x-scroll scrollbar-none gap-4 px-2 py-10">
             {
                 Productos && (Productos.data.map((element, index) => {
                     if(index>=10){

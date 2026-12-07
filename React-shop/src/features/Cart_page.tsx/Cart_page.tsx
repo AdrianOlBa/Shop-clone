@@ -4,7 +4,7 @@ import { Cart_item } from "./Cart_item";
 import { Checkout } from "./Checkout";
 
 export function CartPage() {
-    console.log("cart pageee")
+    console.log("cart page")
     //primero se examina la cantiudad inicial de productos en el carrito
     const [Products, setProducts] = useState<{ [index: string]: string }>(all_products())
 
@@ -53,7 +53,7 @@ export function CartPage() {
         <div className="content h-auto flex flex-row flex-wrap w-full mt-3  p-3">
 
             {/*Listado de productos del carrito*/}
-            <div className="rounded-2xl w-full h-[60vh] lg:h-[80vh] lg:w-2/3 bg-gray-100 border border-gray-300 p-1 md:p-3 shadow-xl overflow-scroll scrollbar-none">
+            <div className="rounded-2xl w-full h-[60vh] lg:h-[80vh] lg:w-2/3 bg-gray-100 border border-gray-300 text-black p-1 md:p-3 shadow-xl overflow-scroll scrollbar-none">
                 {
                     Product_lenght ? Object.entries(Products).map(([Id, Amount]) => { return <Cart_item key={Id} Id={Id} initial_value={Number(Amount)} onUpdateProduct={OnUpdateProduct} /> }) : "Agrega mas productos desde la tienda"
 

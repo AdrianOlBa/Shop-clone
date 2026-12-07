@@ -9,7 +9,7 @@ import { Product_Page } from './features/Product_Page/Product_Page';
 export function App() {
     return (
         <>
-            <div className="h-auto w-full flex flex-col items-center  bg-gray-50 min-h-screen">
+            <div className="h-auto w-full flex flex-col items-center  bg-gray-50 min-h-screen pb-10">
                 <Header />
                 <Routes>
                     <Route index element={<Home/>} />

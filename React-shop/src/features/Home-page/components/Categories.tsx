@@ -12,8 +12,8 @@ export function Categories() {
 
     return (
         <>
-            <div className="text-center text-3xl mt-5">CATEGORIES</div>
-            <div className="w-full flex justify-around my-5">
+            <div className="mt-10 text-center text-black text-bold text-4xl uppercase">Offers in all our categories</div>
+            <div className="mb-10 w-full flex justify-around my-5">
                 {
 
                     valid_Cat.map((element) => { return <Categorie_cart key={element.name} element={element}/> })
