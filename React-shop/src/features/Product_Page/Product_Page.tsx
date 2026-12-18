@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import type { Product_Basic_Data } from "../../types/Product"; // Ajusta la ruta según tu proyecto
-import { NavLink, useParams } from "react-router";
+import {  useParams } from "react-router";
 import { Product_quantity } from "../../utils/localstorage";
 import { Primary_button } from "../../components/Elements/Primary-button";
 import { useAmount } from "./hooks/useAmount";
