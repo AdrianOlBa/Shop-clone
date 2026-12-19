@@ -1,5 +1,5 @@
 {
-  "routes": [
+  "rewrites": [
     { "source": "/shop", "destination": "/" },
     { "source": "/cart", "destination": "/" },
     { "source": "/product/:id", "destination": "/" },
