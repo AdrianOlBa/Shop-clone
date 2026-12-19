@@ -1,8 +1,8 @@
 {
   "routes": [
-    { "src": "/shop", "dest": "/" },
-    { "src": "/cart", "dest": "/" },
-    { "src": "/product/:id", "dest": "/" },
-    { "src": "/(.*)", "dest": "/" }
+    { "source": "/shop", "destination": "/" },
+    { "source": "/cart", "destination": "/" },
+    { "source": "/product/:id", "destination": "/" },
+    { "source": "/(.*)", "destination": "/" }
   ]
 }
